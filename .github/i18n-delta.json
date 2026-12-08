@@ -1,0 +1,116 @@
+{
+  "tool": "sync-check.ps1",
+  "version": "1.0.0",
+  "generatedAt": "2026-12-08T17:36:44.1088242+00:00",
+  "root": "D:\\a\\ytdlnis",
+  "mode": "nofetch",
+  "summary": {
+    "analyzed": 1,
+    "updated": 0,
+    "newStrings": 1,
+    "removals": 0,
+    "gaps": 0,
+    "errors": 0,
+    "pendingKeys": 32,
+    "missingKeys": 0
+  },
+  "baselineUpdated": [],
+  "repos": [
+    {
+      "name": "ytdlnis",
+      "branch": "main",
+      "head": "4000f1b496acbe5585271deee9a6f57e722eac14",
+      "headShort": "4000f1b4",
+      "upstreamRef": "upstream/main",
+      "upstreamCommit": "b873072d4667e1c8299a364f2e0a6a1263f133e5",
+      "baseCommit": "00f3b1b95378adb169314b61f13c1e2a641ef9ee",
+      "baseSource": "baseline",
+      "ahead": 20,
+      "behind": 142,
+      "status": "Novas strings",
+      "added": 31,
+      "modified": 1,
+      "removed": 2,
+      "pending": 32,
+      "baseKeys": 718,
+      "missingKeys": 0,
+      "extraKeys": 2,
+      "coveragePercent": 100.0,
+      "dirtyFiles": [],
+      "sourceDirty": [],
+      "fetchError": "",
+      "error": "",
+      "warnings": [
+        "Modo offline (-NoFetch): git fetch não executado."
+      ],
+      "files": [
+        {
+          "path": "app/src/main/res/values/arrays.xml",
+          "target": "app/src/main/res/values-pt-rBR/arrays.xml",
+          "targetExists": true,
+          "baseKeys": 1,
+          "upstreamKeys": 1,
+          "added": [],
+          "modified": [],
+          "removed": [],
+          "missing": [],
+          "extra": [],
+          "warning": ""
+        },
+        {
+          "path": "app/src/main/res/values/strings.xml",
+          "target": "app/src/main/res/values-pt-rBR/strings.xml",
+          "targetExists": true,
+          "baseKeys": 717,
+          "upstreamKeys": 746,
+          "added": [
+            "allow_install_unknown_apps",
+            "install_cancelled",
+            "install_failed_abi",
+            "install_failed_code",
+            "install_failed_downgrade",
+            "install_failed_incompatible",
+            "install_failed_storage",
+            "installer_no_confirmation",
+            "installer_shizuku_description",
+            "installer_shizuku_not_running",
+            "installer_system_description",
+            "installer_system_unavailable",
+            "lyrics_from",
+            "lyrics_level",
+            "lyrics_line_synced",
+            "lyrics_need_item_data",
+            "lyrics_provider",
+            "lyrics_word_synced",
+            "metadata_disable_tag",
+            "metadata_enable_tag",
+            "metadata_tag_disabled",
+            "no_external_player",
+            "open_in_external_player",
+            "selected_cuts",
+            "show_quick_download_share_menu_summary",
+            "use_dearrow",
+            "use_dearrow_summary",
+            "use_downloaded_package",
+            "use_downloaded_package_summary",
+            "webview_pot_provider",
+            "webview_pot_provider_info"
+          ],
+          "modified": [
+            "embed_lyrics_summary"
+          ],
+          "removed": [
+            "background_update_ytdlp",
+            "lyrics_source"
+          ],
+          "missing": [],
+          "extra": [
+            "background_update_ytdlp",
+            "lyrics_source"
+          ],
+          "warning": ""
+        }
+      ]
+    }
+  ]
+}
